@@ -1,0 +1,68 @@
+﻿@page
+@model Sergeychik.UI.Areas.Admin.Pages.CreateModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+<h4>Ingredient</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+
+        <form method="post">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <!-- Название -->
+            <div class="form-group mb-3">
+                <label asp-for="Ingredient.Name" class="control-label">Название</label>
+                <input asp-for="Ingredient.Name" class="form-control" />
+                <span asp-validation-for="Ingredient.Name" class="text-danger"></span>
+            </div>
+            <!-- Описание -->
+            <div class="form-group mb-3">
+                <label asp-for="Ingredient.Description" class="control-label">Описание</label>
+                <input asp-for="Ingredient.Description" class="form-control" />
+                <span asp-validation-for="Ingredient.Description" class="text-danger"></span>
+            </div>
+            <!-- Количество запаса -->
+            <div class="form-group mb-3">
+                <label asp-for="Ingredient.StockQuantity" class="control-label">Запас, кг</label>
+                <input asp-for="Ingredient.StockQuantity" class="form-control" />
+                <span asp-validation-for="Ingredient.StockQuantity" class="text-danger"></span>
+            </div>
+            <!-- Изображение -->
+            <div class="form-group mb-3">
+                <label asp-for="Ingredient.Image" class="control-label">Изображение</label>
+                <input asp-for="Ingredient.Image" class="form-control" />
+                <span asp-validation-for="Ingredient.Image" class="text-danger"></span>
+            </div>
+            <!-- Коктейль -->
+            <div class="form-group mb-3">
+                <label asp-for="Ingredient.DrinkId" class="control-label">Коктейль</label>
+                <select asp-for="Ingredient.DrinkId" class="form-select"
+                        asp-items="ViewBag.DrinkId">
+                </select>
+                <span asp-validation-for="Ingredient.DrinkId" class="text-danger"></span>
+            </div>
+            <div class="form-group mb-3">
+                <input type="submit"
+                       value="Create"
+                       class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync(
+            "/Views/Shared/_ValidationScriptsPartial.cshtml");
+    }
+}
