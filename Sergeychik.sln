@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36811.4 d17.14
+VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sergeychik.UI", "Sergeychik.UI\Sergeychik.UI.csproj", "{9B75BB50-1288-4E0D-91EC-B5E6B853F0C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sergeychik.Domain", "Sergeychik.Domain\Sergeychik.Domain.csproj", "{F43D75F8-FD33-4DA1-93E1-A7FCC7C42ACE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{9B75BB50-1288-4E0D-91EC-B5E6B853F0C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{9B75BB50-1288-4E0D-91EC-B5E6B853F0C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{9B75BB50-1288-4E0D-91EC-B5E6B853F0C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F43D75F8-FD33-4DA1-93E1-A7FCC7C42ACE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F43D75F8-FD33-4DA1-93E1-A7FCC7C42ACE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F43D75F8-FD33-4DA1-93E1-A7FCC7C42ACE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F43D75F8-FD33-4DA1-93E1-A7FCC7C42ACE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
