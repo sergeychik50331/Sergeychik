@@ -1,0 +1,174 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/lib/font-awesome/css/all.min.css" />
+    <link rel="stylesheet" href="~/Sergeychik.UI.styles.css"
+          asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <div class="container">
+            <!-- Панель навигации -->
+            <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+                <!-- меню сайта -->
+                <a class="navbar-brand" href="#">Сергейчик 50331</a>
+                <div class="navbar-nav">
+                    <a class="nav-item nav-link active" href="#">Лб 1</a>
+                    <a class="nav-item nav-link" href="#">Каталог</a>
+                    <a class="nav-item nav-link" href="#">Администрирование</a>
+                </div>
+                <!-- меню сайта - конец -->
+                <!-- Информация пользователя -->
+                <div class="dropdown ms-auto nav-color">
+                    <button class="btn btn-secondary dropdown-toggle"
+                            type="button" id="dropdownMenuButton"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                        User@gmail.com
+                        <img src="images/default-profile-picture.png" width="30"
+                             alt="User" class="rounded nav-color" />
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <li>
+                            <span class="dropdown-item-text">
+                                <img src="images/default-profile-picture.png"
+                                     width="50" alt="User" class="rounded" />
+                                user@gmail.com
+                            </span>
+                        </li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li>
+                            <form id="logoutForm" class="form-inline" action="#">
+                                <button id="logout" type="submit" class="nav-link
+                                    btn btn-link text-dark">
+                                    Logout
+                                </button>
+                            </form>
+                        </li>
+                    </ul>
+                </div> <!-- Информация пользователя - конец -->
+            </nav> <!-- Панель навигации - конец -->
+        </div><!-- container - конец -->
+    </header><!-- header - конец -->
+    <main class="container pb-3">
+        <h1>Лабораторная работа 1</h1>
+        <h2>Список</h2>
+        <ol type="A">
+            <li>Элемент 0 списка</li>
+            <li>Элемент 1 списка</li>
+            <li>Элемент 2 списка</li>
+            <li>Элемент 3 списка</li>
+            <li>Элемент 4 списка</li>
+        </ol>
+        <hr />
+        <h2>Форма</h2>
+        <form method="post">
+            <!--Список-->
+            <div class="col-sm-10 offset-sm-2">
+                <label class="visually-hidden" for="inlineFormSelectPref">Preference</label>
+                <select class="form-control" id="inlineFormSelectPref">
+                    <option selected>Сделайте выбор</option>
+                    <option value="1">Item 1</option>
+                    <option value="2">Item 2</option>
+                    <option value="3">Item 3</option>
+                </select>
+            </div>
+            <!-- Чек-боксы -->
+            <div class="row mb-3">
+                <div class="col-sm-10 offset-sm-2">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                               name="checkbox1" id="checkbox1" value="1" />
+                        <label class="form-check-label" for="checkbox1">
+                            Чек-бокс 1
+                        </label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox"
+                               name="checkbox2" id="checkbox2" value="1" />
+                        <label class="form-check-label" for="checkbox2">
+                            Чек-бокс 2
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <!-- Радио-кнопки -->
+            <div class="row mb-3">
+                <div class="col-sm-10 offset-sm-2">
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio"
+                               name="radio" id="radio1" value="1" checked />
+                        <label class="form-check-label" for="radio1">
+                            Радио-1
+                        </label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio"
+                               name="radio" id="radio2" value="2" />
+                        <label class="form-check-label" for="radio2">
+                            Радио-2
+                        </label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio"
+                               name="radio" id="radio3" value="3" />
+                        <label class="form-check-label" for="radio3">
+                            Радио-3
+                        </label>
+                    </div>
+                </div>
+            </div>
+            <!-- Поле ввода логина -->
+            <div class="row mb-3">
+                <label for="login" class="col-sm-2 col-form-label">
+                    Логин:
+                </label>
+                <div class="col-sm-10">
+                    <input type="text" class="form-control"
+                           name="login" id="login"
+                           placeholder="Введите имя" />
+                </div>
+            </div>
+            <!-- Поле ввода пароля -->
+            <div class="row mb-3">
+                <label for="password" class="col-sm-2 col-form-label">
+                    Пароль:
+                </label>
+                <div class="col-sm-10">
+                    <input type="password" class="form-control"
+                           name="password" id="password"
+                           placeholder="Введите пароль" />
+                </div>
+            </div>
+            <!-- Кнопка отправки -->
+            <button type="submit" class="btn btn-info text-white">
+                Отправить
+            </button>
+        </form>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="navbar navbar-dark navbar-expand-md bg-dark">   
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-item nav-link" href="http://www.facebook.com">
+                        <i class="fab fa-facebook-f fa-2x"></i>
+                    </a>
+                    <a class="nav-item nav-link" href="http://www.vk.com">
+                        <i class="fab fa-vk fa-2x"></i>
+                    </a>
+                    <a class="nav-item nav-link" href="http://www.twitter.com">
+                        <i class="fab fa-twitter fa-2x"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
