@@ -2,9 +2,11 @@
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Sergeychik.UI.Services;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Sergeychik.UI.Areas.Admin.Pages;
 
+[Authorize(Policy = "admin")]
 public class CreateModel(
     IProductService productService,
     ICategoryService categoryService) : PageModel

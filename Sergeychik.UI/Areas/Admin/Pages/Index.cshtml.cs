@@ -1,8 +1,10 @@
 ﻿using Microsoft.AspNetCore.Mvc.RazorPages;
 using Sergeychik.UI.Services;
+using Microsoft.AspNetCore.Authorization;
 
 namespace Sergeychik.UI.Areas.Admin.Pages;
 
+[Authorize(Policy = "admin")]
 public class IndexModel(
     IProductService productService) : PageModel
 {
